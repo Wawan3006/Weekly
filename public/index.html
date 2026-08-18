@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#2e5b34" />
+<title>Agronomist Weekly Report</title>
+<link rel="manifest" href="./manifest.json" />
+<link rel="icon" href="./icons/icon-192.svg" />
+<link rel="apple-touch-icon" href="./icons/icon-192.svg" />
+<link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <div class="boot-loader" id="bootLoader">
+      <div class="boot-logo">🌱</div>
+      <div class="boot-title">Agronomist Weekly Report</div>
+      <div class="boot-sub">Loading…</div>
+    </div>
+  </div>
+
+  <!-- Leaflet for the Map Dashboard (loaded from CDN; app works without it — map page
+       degrades to a list view if the CDN is unreachable offline). -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- App source, loaded as plain ES modules (no build/bundler required). -->
+  <script type="module" src="./src/app.js"></script>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "agronomist-weekly-report-functions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Netlify serverless functions: secure auth, CRUD API, and email automation for the Agronomist Weekly Report app. Dependencies (pg, bcryptjs, jsonwebtoken, nodemailer) are resolved automatically by Netlify's build system when it deploys this functions directory.",
+  "dependencies": {
+    "pg": "^8.11.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.13"
+  }
+}

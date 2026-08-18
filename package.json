@@ -1,0 +1,14 @@
+{
+  "name": "agronomist-weekly-report",
+  "version": "1.0.0",
+  "description": "Mobile-first offline-capable weekly reporting PWA for agronomists and field teams, with GPS capture, photo documentation, automatic weekly narrative report generation, and server-side email automation via Netlify Functions.",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "dev": "netlify dev"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
